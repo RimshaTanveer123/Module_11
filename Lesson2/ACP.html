@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cascading Effects in CSS</title>
+
+<!-- External-like style (simulated in same file) -->
+<style>
+    /* Inheritance */
+    body {
+        font-family: Arial;
+        color: green;
+    }
+
+    /* Low specificity selector */
+    p {
+        color: blue;
+        font-size: 20px;
+    }
+
+    /* Class selector (higher specificity) */
+    .special {
+        color: purple;
+    }
+
+    /* ID selector (even higher specificity) */
+    #unique {
+        color: orange;
+    }
+
+    /* Same specificity: last rule wins */
+    h2 {
+        color: brown;
+    }
+    h2 {
+        color: teal; /* This will win */
+    }
+</style>
+
+</head>
+<body>
+
+<h2>Cascading Effects Example</h2>
+
+<!-- Inline style (highest priority except !important) -->
+<p id="unique" class="special" style="color:red;">
+    This text shows INHERITANCE, SPECIFICITY, SOURCE ORDER, and INLINE styles.
+</p>
+
+</body>
+</html>
